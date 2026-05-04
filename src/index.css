@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-bg: #818CF8;
+  --color-brand-card: #FFFFFF;
+  --color-brand-primary: #F472B6;
+  --color-brand-secondary: #FBBF24;
+  --color-brand-accent: #34D399;
+  --color-brand-black: #000000;
+}
+
+@utility bru-shadow {
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+@utility bru-shadow-sm {
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+@utility bru-shadow-hover {
+  box-shadow: 12px 12px 0px 0px rgba(0,0,0,1);
+}
